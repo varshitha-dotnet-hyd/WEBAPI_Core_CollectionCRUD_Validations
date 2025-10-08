@@ -1,0 +1,6 @@
+@WEBAPI_Core_CollectionCRUD_Validations_HostAddress = http://localhost:5093
+
+GET {{WEBAPI_Core_CollectionCRUD_Validations_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

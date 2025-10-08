@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WEBAPI_Core_CollectionCRUD_Validations", "WEBAPI_Core_CollectionCRUD_Validations\WEBAPI_Core_CollectionCRUD_Validations.csproj", "{EF0608DD-9F92-47FD-850A-0056B39D30F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EF0608DD-9F92-47FD-850A-0056B39D30F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF0608DD-9F92-47FD-850A-0056B39D30F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF0608DD-9F92-47FD-850A-0056B39D30F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF0608DD-9F92-47FD-850A-0056B39D30F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {234CF0EA-5448-4254-A438-506B9AA013D6}
+	EndGlobalSection
+EndGlobal
